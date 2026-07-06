@@ -30,8 +30,9 @@ marketplaces or operating systems.
 Subject to your compliance with this Agreement, Skyline grants you a
 limited, personal, non-exclusive, non-transferable, non-sublicensable,
 revocable license to download, install, and use Veganalysis on a
-mobile device that you own or control, for your own personal,
-non-commercial use.
+mobile device that you own or control and as permitted by the usage
+rules of the App Store or Google Play (as applicable), for your own
+personal, non-commercial use.
 
 The App is **licensed, not sold,** to you. You acquire no ownership
 interest in the App, and Skyline reserves all rights not expressly
@@ -250,7 +251,11 @@ termination.
 You acknowledge that this Agreement is between you and Skyline only,
 and not with Apple Inc. or Google LLC (each, a **"Marketplace"**).
 Skyline, not the Marketplace, is solely responsible for the App and
-its content.
+its content. The terms of this Agreement are not in conflict with,
+and are no less protective of the Marketplace than, the Marketplace's
+applicable terms of service in effect as of the Effective Date
+(including, in the case of Apple, the Apple Media Services Terms and
+Conditions).
 
 You acknowledge that:
 
