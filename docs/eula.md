@@ -1,8 +1,7 @@
 # End User License Agreement — Veganalysis
 
-**Last updated:** _(set when Veganalysis is first distributed beyond
-the developer's own devices)_
-**Effective:** _(same)_
+**Last updated:** 2026-07-06
+**Effective:** 2026-07-06
 
 **Licensor:** Skyline Trail Computing LLC (Colorado, USA)
 **App:** Veganalysis (iOS; Android planned)
